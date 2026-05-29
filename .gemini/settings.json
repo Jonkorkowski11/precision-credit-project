@@ -1,0 +1,8 @@
+{
+  "context": {
+    "loadMemoryFromIncludeDirectories": true
+  },
+  "ui": {
+    "errorVerbosity": "full"
+  }
+}

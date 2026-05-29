@@ -1,0 +1,51 @@
+/* Auth page shared styles (login + register) */
+.authPage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(10,132,255,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(48,209,88,0.05) 0%, transparent 50%),
+    var(--color-bg-primary);
+}
+.authCard {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.4s ease;
+}
+.authLogo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 2rem;
+}
+.logoIcon { color: var(--color-primary); font-size: 1.2rem; }
+.authCard h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+.authSub { color: var(--color-text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem; }
+.form { display: flex; flex-direction: column; gap: 1.25rem; }
+.error {
+  background: rgba(255,69,58,0.1);
+  border: 1px solid rgba(255,69,58,0.3);
+  color: var(--color-danger);
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+.authFooter {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+.authFooter a { color: var(--color-primary); font-weight: 500; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }

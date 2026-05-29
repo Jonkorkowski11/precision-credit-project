@@ -1,0 +1,35 @@
+version: '3.9'
+
+services:
+  # --- PostgreSQL Database ---
+  postgres:
+    image: postgres:16-alpine
+    container_name: percision_db
+    environment:
+      POSTGRES_USER: percision
+      POSTGRES_PASSWORD: percision_dev_2026
+      POSTGRES_DB: percision_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U percision"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # --- Redis (Celery Broker + Cache) ---
+  redis:
+    image: redis:7-alpine
+    container_name: percision_redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  pgdata:

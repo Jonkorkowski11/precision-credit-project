@@ -1,0 +1,122 @@
+/* Client Detail Page Styles */
+
+.topBar {
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg-secondary);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.clientTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.clientTitle h1 { font-size: 1.4rem; }
+.clientMeta {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.mainArea {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Drop Zone */
+.dropZone {
+  padding: 3rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border: 2px dashed var(--color-border);
+  margin: 1.25rem;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-glass);
+}
+.dropZone:hover,
+.dropZoneActive {
+  border-color: var(--color-primary);
+  background: rgba(10, 132, 255, 0.05);
+}
+.dropZoneUploading {
+  border-color: var(--color-warning);
+  background: rgba(255, 159, 10, 0.05);
+  cursor: wait;
+}
+.dropIcon { font-size: 2.5rem; margin-bottom: 0.75rem; }
+.dropText { font-weight: 600; margin-bottom: 0.25rem; }
+.dropSub { font-size: 0.8rem; color: var(--color-text-muted); }
+.uploadingState { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+
+/* Audit Result */
+.auditResult {
+  padding: 1.25rem 1.5rem;
+  border-top: 1px solid var(--color-border);
+  background: rgba(48, 209, 88, 0.05);
+}
+.auditHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.auditIcon { font-size: 1.5rem; }
+.auditHeader h4 { font-size: 1rem; margin-bottom: 0.15rem; }
+.auditHeader p { font-size: 0.85rem; color: var(--color-text-secondary); }
+
+.auditBreakdown {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+.auditBureau {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+}
+.bureauDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.bureauCount {
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+.auditTypes { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+
+/* Bureau Tag */
+.bureauTag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Left/Right columns */
+.leftCol, .rightCol { min-width: 0; }
+
+@media (max-width: 1024px) {
+  .twoCol { grid-template-columns: 1fr; }
+  .topBar { flex-direction: column; align-items: flex-start; }
+  .clientMeta { margin-left: 0; }
+}
